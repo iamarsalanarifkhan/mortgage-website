@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@theme {
+  --color-navy: #172D4D;
+  --color-ivory: #F4F1EA;
+  --color-gold: #B58A45;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -21,6 +27,7 @@
 
 body {
   background: var(--background);
+  /* background: #172D4D; */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
