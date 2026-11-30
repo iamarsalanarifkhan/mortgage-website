@@ -1,3 +1,5 @@
+import { CTASection } from "./components/home/CTASection"
+import { FAQSection } from "./components/home/FAQSection"
 import { HeroSection } from "./components/home/HeroSection"
 import { HowItWorks } from "./components/home/HowItWorks"
 import { ProductsSection } from "./components/home/ProductsSection"
@@ -10,6 +12,8 @@ const Home = () => {
       <ProductsSection />
       <WhyChooseUs />
       <HowItWorks />
+      <FAQSection />
+      <CTASection />
     </main>
   )
 }

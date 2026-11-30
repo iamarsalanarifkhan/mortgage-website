@@ -28,7 +28,7 @@ export const HeroSection = () => {
 
         <Link
           href="/products"
-          className="mt-8 bg-gold text-ivory px-8 py-4 font-medium"
+          className="mt-8 bg-gold text-ivory px-8 py-4 font-medium rounded-lg"
         >
           Explore Mortgages →
         </Link>

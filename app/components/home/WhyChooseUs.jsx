@@ -8,7 +8,10 @@ export const WhyChooseUs = () => {
         {benefits.map((benefit) => {
           const Icon = benefit.icon;
           return (
-            <div key={benefit.id} className="border border-gold/30 p-8">
+            <div
+              key={benefit.id}
+              className="border border-gold/30 p-8 rounded-2xl"
+            >
               <Icon size={32} className="text-gold mb-6" />
               <h3 className="text-xl font-medium mb-3">{benefit.title}</h3>
               <p className="text-ivory/80 leading-relaxed">
